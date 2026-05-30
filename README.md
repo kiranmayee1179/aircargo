@@ -26,7 +26,8 @@ A simple web application to manage air cargo booking requests.
 
 Add your screenshots here:
 
-
+Screenshot 2026-05-30 175647.png
+Screenshot 2026-05-30 175702.png
 
 ---
 
